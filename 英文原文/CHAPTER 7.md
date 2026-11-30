@@ -221,9 +221,9 @@ To form the present active and passive subjunctive of *all* conjugations:
 1. take the present stem  
 2. *change the stem* by replacing the stem *vowels* with the following infixes: [^2]
 
-   | 1st | 2nd | 3rd | 3rd i-stem | 4th |
-   |—|—|—|—|—|
-   | -ē- | -eā- | -ā- | -iā- | -iā- |
+   | 1st | 2nd  | 3rd | 3rd i-stem | 4th  |
+   |-----|------|-----|------------|------|
+   | -ē- | -eā- | -ā- | -iā-       | -iā- |
 
 3. add the active or passive personal endings directly to the changed present stem (use **-m/-r** for first person singular)  
 
