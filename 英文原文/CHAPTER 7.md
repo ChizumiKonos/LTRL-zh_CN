@@ -221,9 +221,9 @@ To form the present active and passive subjunctive of *all* conjugations:
 1. take the present stem  
 2. *change the stem* by replacing the stem *vowels* with the following infixes: [^2]
 
- | 1st | 2nd | 3rd | 3rd i-stem | 4th |
- |—|—|—|—|—|
- | -ē- | -eā- | -ā- | -iā- | -iā- |
+   | 1st | 2nd | 3rd | 3rd i-stem | 4th |
+   |—|—|—|—|—|
+   | -ē- | -eā- | -ā- | -iā- | -iā- |
 
 3. add the active or passive personal endings directly to the changed present stem (use **-m/-r** for first person singular)  
 
@@ -651,8 +651,8 @@ The syntax of **cūrae** and **dōnō** is **Dative of Purpose**. The syntax of 
 
 2. Although the Dative of Purpose frequently appears with a Dative of Reference in the double dative construction, it may also appear alone. For example:  
 
-**Militēs ad Crassum *auxiliō* missī sunt.**  
-Soldiers were sent to Crassus *for the purpose of* aid.  
+   **Militēs ad Crassum *auxiliō* missī sunt.**  
+   Soldiers were sent to Crassus *for the purpose of* aid.  
 
 ## §73. Dative of Advantage, Dative of Disadvantage
 
