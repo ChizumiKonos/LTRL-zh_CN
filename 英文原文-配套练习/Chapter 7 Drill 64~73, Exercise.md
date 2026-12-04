@@ -218,6 +218,8 @@ Example: Sī Rōmae *vīverem*, cūrīs carērem.
 2. **If I were living in Rome, I would be without cares.** 
 3. **imperf. subjunc. in the protasis of a Pres. Contrary-to-Fact conditional sentence** 
 
+-----------
+
 1. Tē laetē *accipiāmus* sī rūs veniās. 
 2. Tē laetē accipiēmus sī rūs *veniēs*.
 3. Nisi īnfēlīx nōbīs vidērētur puella, eī pecūniam nōn *darēmus*. 
